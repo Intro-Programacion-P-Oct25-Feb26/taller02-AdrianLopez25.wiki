@@ -75,6 +75,7 @@ Creado por <ubicar su usuario de github>
 git add .
 ```
 En esta **circunstacia el comando git add sería opcional**; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
+
 <img width="752" height="63" alt="image" src="https://github.com/user-attachments/assets/3cdf9b10-47a6-41f8-a1ee-1e33413236c1" />
 
 12. Ejecutar el comando
