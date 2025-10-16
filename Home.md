@@ -6,8 +6,10 @@ Welcome to the taller02-AdrianLopez25 wiki!
 En el presente repositorio realizar la siguientes tareas:
 1. Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
 <img width="719" height="179" alt="Captura de pantalla 2025-10-16 115929" src="https://github.com/user-attachments/assets/904c9477-b41c-413c-8e63-e4dc830543db" />
+
 2. Crear un proyecto con el **IDE de programación Netbeans**, llamado **proyecto01**, el proyecto debe **ser ubicado en la carpeta** creada mediante el proceso de clonación.
 <img width="1912" height="1131" alt="image" src="https://github.com/user-attachments/assets/fe83464c-0b12-42ab-8327-c04e5a1ffd4e" />
+
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
 
 ```
